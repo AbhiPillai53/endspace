@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Endspace — Model workspace</title>
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('endspace.theme') === 'dark' ? 'dark' : 'light';
+    } catch { document.documentElement.dataset.theme = 'light'; }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#workspace"><span class="mark">E</span><span class="brandname">Endspace</span></a>
+    <button class="profileCard" id="profileButton" type="button" aria-label="Edit your profile">
+      <span class="profileAvatar" id="profileAvatar">S</span>
+      <span class="profileInfo"><strong id="profileName">Student</strong><small id="profileBio">Student workspace</small></span>
+      <span class="profileEdit" aria-hidden="true">✎</span>
+    </button>
+    <div class="navlabel">WORKSPACE</div>
+    <nav aria-label="Main navigation">
+      <a class="nav" href="#workspace" data-route="workspace" aria-label="Overview"><span class="navicon">▦</span><span class="navtext">Overview</span></a>
+      <a class="nav" href="#models" data-route="models" aria-label="My models"><span class="navicon">◇</span><span class="navtext">My models</span></a>
+      <a class="nav" href="#builder" data-route="builder" aria-label="Model builder"><span class="navicon">＋</span><span class="navtext">Model builder</span></a>
+      <a class="nav" href="#guide" data-route="guide" aria-label="Learning guide"><span class="navicon">▤</span><span class="navtext">Learning guide</span></a>
+    </nav>
+    <div class="sidebottom">Endspace · Student studio</div>
+  </aside>
+  <div class="shell">
+    <header class="topbar">
+      <div class="crumb">Workspace <span>/</span> <b id="crumb">Overview</b></div>
+      <div class="topactions">
+        <button class="themebtn" id="themeToggle" type="button" aria-label="Switch to dark mode">☾ <span>Dark mode</span></button>
+        <a class="help" href="#guide">? &nbsp; Guide</a>
+      </div>
+    </header>
+    <main id="app" tabindex="-1"></main>
+  </div>
+  <dialog id="profileDialog">
+    <form id="profileForm">
+      <div class="kicker">YOUR PROFILE</div>
+      <h2>Edit profile</h2>
+      <label for="profileNameInput">Display name</label>
+      <input id="profileNameInput" maxlength="40" required>
+      <label for="profileBioInput">Workspace description</label>
+      <input id="profileBioInput" maxlength="60">
+      <label for="profileColorInput">Avatar colour</label>
+      <select id="profileColorInput">
+        <option value="lavender">Lavender</option>
+        <option value="peach">Peach</option>
+        <option value="sage">Sage</option>
+        <option value="blue">Blue</option>
+      </select>
+      <p class="muted" id="profileStatus" role="status"></p>
+      <div class="actions">
+        <button class="btn alt" id="cancelProfile" type="button">Cancel</button>
+        <button class="btn" type="submit">Save profile</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="model.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
+

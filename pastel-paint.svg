@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="rough" x="-10%" y="-15%" width="120%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045 .28" numOctaves="3" seed="8" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="11" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#rough)">
+    <path d="M517 29 Q704 -5 923 24 L930 103 Q715 84 532 131 L505 109Z" fill="#b8a6e3" opacity=".38"/>
+    <path d="M581 104 Q734 76 921 91 L923 168 Q756 154 594 191 L562 164Z" fill="#cbb9ee" opacity=".58"/>
+    <path d="M667 173 Q798 146 935 163 L931 235 Q795 219 654 257Z" fill="#e9b8ad" opacity=".45"/>
+    <path d="M585 239 Q759 204 930 228 L932 287 Q744 269 575 296Z" fill="#b5bfae" opacity=".36"/>
+    <path d="M12 281 Q132 271 274 280 L273 286 Q126 279 10 289Z" fill="#af9bd9" opacity=".35"/>
+  </g>
+  <g fill="none" stroke-linecap="round" opacity=".26">
+    <path d="M614 45 Q767 18 892 35 M634 53 Q781 29 899 42 M605 146 Q758 117 890 122" stroke="#a895d4" stroke-width="2"/>
+    <path d="M691 207 Q801 185 908 195 M685 216 Q791 195 907 204" stroke="#bd897e" stroke-width="2"/>
+  </g>
+</svg>

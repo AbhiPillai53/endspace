@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 51 Q29 44 37 43 L91 40 105 52 196 48 Q205 48 205 57 L199 132 36 137Z" fill="#c4b2e7" stroke="#8069a8" stroke-width="2"/>
+    <g transform="rotate(-7 115 87)">
+      <path d="M52 24 L145 22 151 103 56 109Z" fill="#fff5e7" stroke="#9180a9" stroke-width="1.8"/>
+      <path d="M65 40 L132 37 M66 50 L132 48 M66 61 L125 58 M67 72 L119 69" stroke="#b4a4c6" stroke-width="2"/>
+    </g>
+    <g transform="rotate(9 157 90)">
+      <path d="M129 30 L183 31 184 107 128 108Z" fill="#dce9d8" stroke="#789681" stroke-width="1.8"/>
+      <path d="M138 44 L173 44 M139 54 L170 54 M139 65 L166 65" stroke="#94ad98" stroke-width="2"/>
+    </g>
+    <path d="M29 76 Q28 69 36 69 L91 68 103 78 208 71 Q215 71 211 81 L199 139 Q197 145 188 145 L43 149 Q36 149 34 141Z" fill="#e6c1b0" stroke="#a67c79" stroke-width="2"/>
+    <path d="M43 86 Q109 89 198 81" fill="none" stroke="#f8ded0" stroke-width="2"/>
+    <path d="M98 105 L145 103 146 119 99 121Z" fill="#fff5e7" stroke="#b28c85" stroke-width="1.5"/>
+    <path d="M108 113 L135 112" stroke="#b28c85" stroke-width="2"/>
+    <path d="M18 38 l-5 -6 M207 37 l7 -7 M217 49 l8 -2" fill="none" stroke="#9980c4" stroke-width="2"/>
+  </g>
+</svg>
